@@ -1,55 +1,59 @@
-***Olá, sou Analista Consultor Especialista em Observabilidade, e Dev. Pleno/Sr | C#, Web, Python, Database, Entendimento Geral de TI***
-<br><br>
+![Gabriel Moreira — Observabilidade, SRE e Desenvolvimento](./assets/profile.svg)
 
-### Linguagens e Ferramentas 🛠 
+Sou **consultor especialista em observabilidade** e desenvolvedor. Uso OpenTelemetry para instrumentar aplicações e NRQL no New Relic para investigar erros e gargalos de desempenho.
 
-![C#](https://img.shields.io/badge/C%23-892CA0?style=flat-square&logo=c-sharp&logoColor=ffffff)
-![NodeJS](https://img.shields.io/badge/-Nodejs-339933?style=flat-square&logo=Node.js&logoColor=ffffff)
-![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=flat-square&logo=html5&logoColor=ffffff)
-![CSS](https://img.shields.io/badge/-CSS3-%231572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
-![PHP](https://img.shields.io/badge/-PHP-%23000D27?style=flat-square&logo=php&logoColor=ffffff)
-![VS Code](http://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=ffffff)
-![Visual Studio](http://img.shields.io/badge/-Visual%20Studio-892CA0?style=flat-square&logo=visual-studio-code&logoColor=ffffff)
+## Tecnologias
 
-#### Banco de Dados
+**Observabilidade**
 
-![MySql](https://img.shields.io/badge/MySQL-326DE6?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL](https://img.shields.io/badge/-Sql%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=ffffff)
-![PL-SQL](https://img.shields.io/badge/PLSQL-CA2136?style=for-the-badge&logo=oracle&logoColor=white)
+<p>
+<img src="./assets/skills/newrelic.svg" alt="New Relic">
+<img src="./assets/skills/opentelemetry.svg" alt="OpenTelemetry">
+<img src="./assets/skills/grafana.svg" alt="Grafana">
+</p>
 
-#### Cloud
+**Desenvolvimento**
 
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-C74634?style=for-the-badge&logo=oracle&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+<p>
+<img src="./assets/skills/csharp.svg" alt="C#">
+<img src="./assets/skills/python.svg" alt="Python">
+<img src="./assets/skills/nodejs.svg" alt="Node.js">
+<img src="./assets/skills/javascript.svg" alt="JavaScript">
+<img src="./assets/skills/php.svg" alt="PHP">
+<img src="./assets/skills/html5.svg" alt="HTML5">
+<img src="./assets/skills/css.svg" alt="CSS">
+</p>
 
-#### OS
+**Bancos de dados e infraestrutura**
 
-![Windows](http://img.shields.io/badge/-Windows-0078D6?style=flat-square&logo=windows&logoColor=ffffff)
-![Ubuntu/Linux](https://img.shields.io/badge/Ubuntu-E34F26?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-000000?style=for-the-badge&logo=kali-linux&logoColor=white)
-#### Extra
+<p>
+<img src="./assets/skills/mysql.svg" alt="MySQL">
+<img src="./assets/skills/sql-server.svg" alt="SQL Server">
+<img src="./assets/skills/plsql.svg" alt="PL/SQL">
+<img src="./assets/skills/oci.svg" alt="Oracle Cloud">
+<img src="./assets/skills/google-cloud.svg" alt="Google Cloud">
+<img src="./assets/skills/docker.svg" alt="Docker">
+</p>
 
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
+<details>
+<summary>Sistemas operacionais e outras ferramentas</summary>
 
+<p>
+<img src="./assets/skills/ubuntu.svg" alt="Ubuntu">
+<img src="./assets/skills/kalilinux.svg" alt="Kali Linux">
+<img src="./assets/skills/windows.svg" alt="Windows">
+<img src="./assets/skills/github.svg" alt="GitHub">
+<img src="./assets/skills/vscode.svg" alt="VS Code">
+<img src="./assets/skills/visualstudio.svg" alt="Visual Studio">
+<img src="./assets/skills/sap.svg" alt="SAP">
+</p>
 
-<br/>
+</details>
 
----
+## Projetos em destaque
 
+**[OpenTelemetry em um jogo multiplayer](https://github.com/GabrielMaestre/CORALOGIX-HACKATHON-SIMPLES)**<br>
+Instrumentação de um servidor Node.js para o hackathon da Coralogix. O projeto rastreia requisições e conta sessões, partidas iniciadas e entradas de jogadores.
 
-***Github Stats***
-<p><img align="left" src="https://github-readme-stats.vercel.app/api?username=GabrielMaestre&show_icons=true&theme=radical" alt="GabrielMaestre" /></p>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielMaestre&layout=compact&theme=radical" alt="GabrielMaestre" /></p>
-
-
-<hr>
-
-[🦜 PaPaGaio](https://cultofthepartyparrot.com)
-
-<div>
-	<img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" width="30" height="30"/>
-</div>
-
------
+**[JSON to SQL](https://github.com/GabrielMaestre/JSON-to-SQL)**<br>
+Script em Node.js que lê dashboards no formato JSON e gera um comando SQL `INSERT` por arquivo.

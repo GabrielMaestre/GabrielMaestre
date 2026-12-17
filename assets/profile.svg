@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 206" width="1000" height="206" role="img" aria-labelledby="title">
+  <title id="title">Gabriel Moreira — Observabilidade, SRE e Desenvolvimento</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".2">
+      <stop stop-color="#0b1729"/>
+      <stop offset=".65" stop-color="#0d2038"/>
+      <stop offset="1" stop-color="#131b39"/>
+    </linearGradient>
+    <linearGradient id="wave">
+      <stop stop-color="#54e6cf" stop-opacity="0"/>
+      <stop offset=".29" stop-color="#4df0d0"/>
+      <stop offset=".62" stop-color="#51bcff"/>
+      <stop offset="1" stop-color="#9a87ff"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#afdaff" opacity=".22"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="206" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="206" fill="url(#bg)"/>
+    <rect x="540" width="460" height="206" fill="url(#grid)"/>
+    <g stroke="url(#wave)" fill="none">
+      <path d="M500 114.0 C590 127.0 595 45.0 661 94.0 S758 215.0 831 102.0 S936 -10.0 1020 72.0" opacity="0.88" stroke-width="1.95"/>
+      <path d="M500 115.3 C590 127.1 595 48.7 661 96.4 S758 206.8 831 100.5 S936 0.1 1020 73.7" opacity="0.82" stroke-width="1"/>
+      <path d="M500 116.6 C590 127.3 595 52.4 661 98.9 S758 198.6 831 99.1 S936 10.1 1020 75.4" opacity="0.76" stroke-width="1"/>
+      <path d="M500 117.9 C590 127.4 595 56.0 661 101.3 S758 190.4 831 97.6 S936 20.2 1020 77.1" opacity="0.71" stroke-width="1"/>
+      <path d="M500 119.1 C590 127.6 595 59.7 661 103.7 S758 182.1 831 96.1 S936 30.3 1020 78.9" opacity="0.65" stroke-width="1"/>
+      <path d="M500 120.4 C590 127.7 595 63.4 661 106.1 S758 173.9 831 94.7 S936 40.4 1020 80.6" opacity="0.60" stroke-width="1"/>
+      <path d="M500 121.7 C590 127.9 595 67.1 661 108.6 S758 165.7 831 93.2 S936 50.4 1020 82.3" opacity="0.56" stroke-width="1"/>
+      <path d="M500 123.0 C590 128.0 595 70.8 661 111.0 S758 157.5 831 91.8 S936 60.5 1020 84.0" opacity="0.51" stroke-width="1"/>
+      <path d="M500 124.3 C590 128.1 595 74.4 661 113.4 S758 149.3 831 90.3 S936 70.6 1020 85.7" opacity="0.47" stroke-width="1"/>
+      <path d="M500 125.6 C590 128.3 595 78.1 661 115.9 S758 141.1 831 88.8 S936 80.6 1020 87.4" opacity="0.44" stroke-width="1"/>
+      <path d="M500 126.9 C590 128.4 595 81.8 661 118.3 S758 132.9 831 87.4 S936 90.7 1020 89.1" opacity="0.41" stroke-width="1"/>
+      <path d="M500 128.1 C590 128.6 595 85.5 661 120.7 S758 124.6 831 85.9 S936 100.8 1020 90.9" opacity="0.39" stroke-width="1"/>
+      <path d="M500 129.4 C590 128.7 595 89.1 661 123.1 S758 116.4 831 84.4 S936 110.9 1020 92.6" opacity="0.37" stroke-width="1"/>
+      <path d="M500 130.7 C590 128.9 595 92.8 661 125.6 S758 108.2 831 83.0 S936 120.9 1020 94.3" opacity="0.36" stroke-width="1"/>
+      <path d="M500 132.0 C590 129.0 595 96.5 661 128.0 S758 100.0 831 81.5 S936 131.0 1020 96.0" opacity="0.36" stroke-width="1"/>
+      <path d="M500 133.3 C590 129.1 595 100.2 661 130.4 S758 91.8 831 80.0 S936 141.1 1020 97.7" opacity="0.36" stroke-width="1"/>
+      <path d="M500 134.6 C590 129.3 595 103.9 661 132.9 S758 83.6 831 78.6 S936 151.1 1020 99.4" opacity="0.37" stroke-width="1"/>
+      <path d="M500 135.9 C590 129.4 595 107.5 661 135.3 S758 75.4 831 77.1 S936 161.2 1020 101.1" opacity="0.39" stroke-width="1"/>
+      <path d="M500 137.1 C590 129.6 595 111.2 661 137.7 S758 67.1 831 75.6 S936 171.3 1020 102.9" opacity="0.41" stroke-width="1"/>
+      <path d="M500 138.4 C590 129.7 595 114.9 661 140.1 S758 58.9 831 74.2 S936 181.4 1020 104.6" opacity="0.44" stroke-width="1"/>
+      <path d="M500 139.7 C590 129.9 595 118.6 661 142.6 S758 50.7 831 72.7 S936 191.4 1020 106.3" opacity="0.47" stroke-width="1"/>
+      <path d="M500 141.0 C590 130.0 595 122.2 661 145.0 S758 42.5 831 71.2 S936 201.5 1020 108.0" opacity="0.51" stroke-width="1"/>
+      <path d="M500 142.3 C590 130.1 595 125.9 661 147.4 S758 34.3 831 69.8 S936 211.6 1020 109.7" opacity="0.56" stroke-width="1"/>
+      <path d="M500 143.6 C590 130.3 595 129.6 661 149.9 S758 26.1 831 68.3 S936 221.6 1020 111.4" opacity="0.60" stroke-width="1"/>
+      <path d="M500 144.9 C590 130.4 595 133.3 661 152.3 S758 17.9 831 66.9 S936 231.7 1020 113.1" opacity="0.65" stroke-width="1"/>
+      <path d="M500 146.1 C590 130.6 595 137.0 661 154.7 S758 9.6 831 65.4 S936 241.8 1020 114.9" opacity="0.71" stroke-width="1"/>
+      <path d="M500 147.4 C590 130.7 595 140.6 661 157.1 S758 1.4 831 63.9 S936 251.9 1020 116.6" opacity="0.76" stroke-width="1"/>
+      <path d="M500 148.7 C590 130.9 595 144.3 661 159.6 S758 -6.8 831 62.5 S936 261.9 1020 118.3" opacity="0.82" stroke-width="1"/>
+      <path d="M500 150.0 C590 131.0 595 148.0 661 162.0 S758 -15.0 831 61.0 S936 272.0 1020 120.0" opacity="0.88" stroke-width="1.95"/>
+    </g>
+    <g fill="#d3fff7">
+      <circle cx="661" cy="94" r="4"/>
+      <circle cx="661" cy="94" r="9" fill="none" stroke="#55ecd4" opacity=".6"/>
+      <circle cx="831" cy="61" r="4"/>
+      <circle cx="831" cy="61" r="9" fill="none" stroke="#75cbff" opacity=".65"/>
+    </g>
+    <g font-family="Arial, Liberation Sans, sans-serif">
+      <text x="48" y="100" font-size="60" font-weight="700" letter-spacing="-2" fill="#f2f7ff">Gabriel Moreira</text>
+      <text x="50" y="144" font-size="24" fill="#b9d1e9">Observabilidade<tspan dx="10" fill="#58e8d0">/</tspan><tspan dx="10">SRE</tspan><tspan dx="10" fill="#58e8d0">/</tspan><tspan dx="10">Desenvolvimento</tspan></text>
+    </g>
+  </g>
+</svg>
