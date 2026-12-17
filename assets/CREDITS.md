@@ -2,8 +2,8 @@
 
 Os ícones foram adaptados para uso neste perfil. As marcas pertencem aos respectivos titulares.
 
-- [Simple Icons](https://github.com/simple-icons/simple-icons) ([CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md)) — New Relic, OpenTelemetry, Grafana, Python, Node.js, JavaScript, PHP, HTML5, CSS, MySQL, Google Cloud, Ubuntu, Kali Linux, GitHub e SAP.
-- [Devicon](https://github.com/devicons/devicon) (MIT) — C#, SQL Server, Docker, Windows, VS Code e Visual Studio.
+- [Simple Icons](https://github.com/simple-icons/simple-icons) ([CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md)) — New Relic, OpenTelemetry, Grafana, Python, Node.js, JavaScript, PHP, HTML5, CSS, React, PostgreSQL, MySQL, AWS, Google Cloud, Linux (Amazon Linux), Alpine Linux, Ubuntu, Kali Linux, GitHub e SAP.
+- [Devicon](https://github.com/devicons/devicon) (MIT) — C#, SQL Server, Docker, Windows e gRPC.
 - As marcas de PL/SQL e Oracle Cloud usam uma representação geométrica do símbolo da Oracle.
 
 ## Devicon

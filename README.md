@@ -17,19 +17,34 @@ Sou **consultor especialista em observabilidade** e desenvolvedor. Uso OpenTelem
 <p>
 <img src="./assets/skills/csharp.svg" alt="C#">
 <img src="./assets/skills/python.svg" alt="Python">
-<img src="./assets/skills/nodejs.svg" alt="Node.js">
 <img src="./assets/skills/javascript.svg" alt="JavaScript">
+<img src="./assets/skills/nodejs.svg" alt="Node.js">
 <img src="./assets/skills/php.svg" alt="PHP">
-<img src="./assets/skills/html5.svg" alt="HTML5">
-<img src="./assets/skills/css.svg" alt="CSS">
 </p>
 
-**Bancos de dados e infraestrutura**
+**Web e protocolos**
 
 <p>
+<img src="./assets/skills/react.svg" alt="React">
+<img src="./assets/skills/html5.svg" alt="HTML5">
+<img src="./assets/skills/css.svg" alt="CSS">
+<img src="./assets/skills/http.svg" alt="HTTP">
+<img src="./assets/skills/grpc.svg" alt="gRPC">
+</p>
+
+**Bancos de dados**
+
+<p>
+<img src="./assets/skills/postgresql.svg" alt="PostgreSQL">
 <img src="./assets/skills/mysql.svg" alt="MySQL">
 <img src="./assets/skills/sql-server.svg" alt="SQL Server">
 <img src="./assets/skills/plsql.svg" alt="PL/SQL">
+</p>
+
+**Nuvem e infraestrutura**
+
+<p>
+<img src="./assets/skills/aws.svg" alt="AWS">
 <img src="./assets/skills/oci.svg" alt="Oracle Cloud">
 <img src="./assets/skills/google-cloud.svg" alt="Google Cloud">
 <img src="./assets/skills/docker.svg" alt="Docker">
@@ -39,21 +54,19 @@ Sou **consultor especialista em observabilidade** e desenvolvedor. Uso OpenTelem
 <summary>Sistemas operacionais e outras ferramentas</summary>
 
 <p>
+<img src="./assets/skills/amazon-linux.svg" alt="Amazon Linux">
+<img src="./assets/skills/alpine.svg" alt="Alpine Linux">
 <img src="./assets/skills/ubuntu.svg" alt="Ubuntu">
 <img src="./assets/skills/kalilinux.svg" alt="Kali Linux">
 <img src="./assets/skills/windows.svg" alt="Windows">
 <img src="./assets/skills/github.svg" alt="GitHub">
-<img src="./assets/skills/vscode.svg" alt="VS Code">
-<img src="./assets/skills/visualstudio.svg" alt="Visual Studio">
 <img src="./assets/skills/sap.svg" alt="SAP">
 </p>
 
 </details>
 
-## Projetos em destaque
-
-**[OpenTelemetry em um jogo multiplayer](https://github.com/GabrielMaestre/CORALOGIX-HACKATHON-SIMPLES)**<br>
-Instrumentação de um servidor Node.js para o hackathon da Coralogix. O projeto rastreia requisições e conta sessões, partidas iniciadas e entradas de jogadores.
-
-**[JSON to SQL](https://github.com/GabrielMaestre/JSON-to-SQL)**<br>
-Script em Node.js que lê dashboards no formato JSON e gera um comando SQL `INSERT` por arquivo.
+<p align="center">
+  <a href="https://cultofthepartyparrot.com">
+    <img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" width="30" height="30" alt="PaPaGaio">
+  </a>
+</p>
