@@ -1,6 +1,8 @@
 ![Gabriel Moreira — Observabilidade, SRE e Desenvolvimento](./assets/profile.svg)
 
-Sou **consultor especialista em observabilidade** e desenvolvedor. Uso OpenTelemetry para instrumentar aplicações e NRQL no New Relic para investigar erros e gargalos de desempenho.
+Sou **especialista em observabilidade** e desenvolvedor. Atuo em consultoria de SRE e ajudo equipes de engenharia a tornar seus sistemas mais confiáveis.
+
+**Contato** · [AGERI](https://ageri.com.br/)
 
 ## Tecnologias
 
@@ -64,6 +66,10 @@ Sou **consultor especialista em observabilidade** e desenvolvedor. Uso OpenTelem
 </p>
 
 </details>
+
+## Atividade no GitHub
+
+[![Atividade pública no GitHub por ano, com totais de commits, pull requests, issues e PRs revisados](./assets/activity.svg)](https://github.com/GabrielMaestre?tab=overview)
 
 <p align="center">
   <a href="https://cultofthepartyparrot.com">

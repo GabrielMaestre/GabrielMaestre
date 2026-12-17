@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+  <title id="title">110 Commits · 4 PRs criados · 25 Issues criadas · 0 PRs revisados</title>
+  <desc id="desc">Atividade pública por ano. 2020: 8, 2021: 48, 2022: 53, 2023: 16, 2024: 6, 2025: 5, 2026: 3.</desc>
+  <defs>
+    <linearGradient id="bar" x2="0" y2="1">
+      <stop stop-color="#5aead5"/>
+      <stop offset="1" stop-color="#4391ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="340" rx="18" fill="#0d1c31"/>
+  <g font-family="Arial, Liberation Sans, sans-serif" fill="#edf4ff" text-anchor="middle">
+    <text x="112" y="52" font-size="36" font-weight="bold">110</text>
+    <text x="112" y="80" font-size="19" fill="#b9d1e9">Commits</text>
+    <text x="337" y="52" font-size="36" font-weight="bold">4</text>
+    <text x="337" y="80" font-size="19" fill="#b9d1e9">PRs criados</text>
+    <text x="562" y="52" font-size="36" font-weight="bold">25</text>
+    <text x="562" y="80" font-size="19" fill="#b9d1e9">Issues criadas</text>
+    <text x="787" y="52" font-size="36" font-weight="bold">0</text>
+    <text x="787" y="80" font-size="19" fill="#b9d1e9">PRs revisados</text>
+    <path d="M32 104H868 M32 284H868" stroke="#314760"/>
+    <text x="450" y="134" font-size="18" fill="#bed5ed">Contribuições públicas por ano · commits, PRs e issues</text>
+    <rect x="56" y="266.642" width="68" height="17.3585" rx="3" fill="url(#bar)"/>
+    <text x="90" y="256.642" font-size="18" font-weight="bold">8</text>
+    <text x="90" y="316" font-size="18" fill="#b9d1e9">2020</text>
+    <rect x="176" y="179.849" width="68" height="104.151" rx="3" fill="url(#bar)"/>
+    <text x="210" y="169.849" font-size="18" font-weight="bold">48</text>
+    <text x="210" y="316" font-size="18" fill="#b9d1e9">2021</text>
+    <rect x="296" y="169" width="68" height="115" rx="3" fill="url(#bar)"/>
+    <text x="330" y="159" font-size="18" font-weight="bold">53</text>
+    <text x="330" y="316" font-size="18" fill="#b9d1e9">2022</text>
+    <rect x="416" y="249.283" width="68" height="34.717" rx="3" fill="url(#bar)"/>
+    <text x="450" y="239.283" font-size="18" font-weight="bold">16</text>
+    <text x="450" y="316" font-size="18" fill="#b9d1e9">2023</text>
+    <rect x="536" y="270.981" width="68" height="13.0189" rx="3" fill="url(#bar)"/>
+    <text x="570" y="260.981" font-size="18" font-weight="bold">6</text>
+    <text x="570" y="316" font-size="18" fill="#b9d1e9">2024</text>
+    <rect x="656" y="273.151" width="68" height="10.8491" rx="3" fill="url(#bar)"/>
+    <text x="690" y="263.151" font-size="18" font-weight="bold">5</text>
+    <text x="690" y="316" font-size="18" fill="#b9d1e9">2025</text>
+    <rect x="776" y="277.491" width="68" height="6.50943" rx="3" fill="url(#bar)"/>
+    <text x="810" y="267.491" font-size="18" font-weight="bold">3</text>
+    <text x="810" y="316" font-size="18" fill="#b9d1e9">2026</text>
+  </g>
+</svg>
