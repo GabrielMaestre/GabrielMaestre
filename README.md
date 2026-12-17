@@ -67,9 +67,15 @@ Sou **especialista em observabilidade** e desenvolvedor. Atuo em consultoria de 
 
 </details>
 
-## Atividade no GitHub
+---
 
-[![Atividade pública no GitHub por ano, com totais de commits, pull requests, issues e PRs revisados](./assets/activity.svg)](https://github.com/GabrielMaestre?tab=overview)
+<p align="center">
+  <a href="https://github.com/GabrielMaestre?tab=overview">
+    <img src="https://github-stats-extended.vercel.app/api?username=GabrielMaestre&amp;show_icons=true&amp;show=reviews&amp;include_all_commits=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;locale=pt-br&amp;custom_title=Atividade%20no%20GitHub&amp;bg_color=0d1c31&amp;title_color=5aead5&amp;text_color=edf4ff&amp;icon_color=62baff&amp;hide_border=true&amp;border_radius=12&amp;card_width=380" alt="Totais de commits, pull requests, revisões e issues de GabrielMaestre no GitHub">
+  </a>
+</p>
+
+[![Gráfico de contribuições de GabrielMaestre nos últimos 31 dias](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GabrielMaestre&bg_color=0d1c31&color=bed5ed&line=5aead5&point=62baff&area=true&area_color=4391ec&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias&radius=12)](https://github.com/GabrielMaestre?tab=overview)
 
 <p align="center">
   <a href="https://cultofthepartyparrot.com">
