@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="40" viewBox="0 0 88 40" role="img" aria-label="HTTP">
+  <rect x=".5" y="1.5" width="87" height="37" rx="8" fill="#122036" stroke="#31435a"/>
+  <g transform="translate(10 10) scale(0.8333333)" fill="#6AE2CF"><g fill="none" stroke="#6ae2cf" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18l-4-4M21 17H3l4 4"/></g></g>
+  <text x="38" y="25" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="bold" fill="#edf4ff">HTTP</text>
+</svg>

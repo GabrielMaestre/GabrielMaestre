@@ -1,55 +1,84 @@
-***Olá, sou Analista Consultor Especialista em Observabilidade, e Dev. Pleno/Sr | C#, Web, Python, Database, Entendimento Geral de TI***
-<br><br>
+![Gabriel Moreira — Observabilidade, SRE e Desenvolvimento](./assets/profile.svg)
 
-### Linguagens e Ferramentas 🛠 
+Sou **especialista em observabilidade** e desenvolvedor. Atuo em consultoria de SRE e ajudo equipes de engenharia a tornar seus sistemas mais confiáveis.
 
-![C#](https://img.shields.io/badge/C%23-892CA0?style=flat-square&logo=c-sharp&logoColor=ffffff)
-![NodeJS](https://img.shields.io/badge/-Nodejs-339933?style=flat-square&logo=Node.js&logoColor=ffffff)
-![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=flat-square&logo=html5&logoColor=ffffff)
-![CSS](https://img.shields.io/badge/-CSS3-%231572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
-![PHP](https://img.shields.io/badge/-PHP-%23000D27?style=flat-square&logo=php&logoColor=ffffff)
-![VS Code](http://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=ffffff)
-![Visual Studio](http://img.shields.io/badge/-Visual%20Studio-892CA0?style=flat-square&logo=visual-studio-code&logoColor=ffffff)
+**Contato** · [AGERI](https://ageri.com.br/)
 
-#### Banco de Dados
+## Tecnologias
 
-![MySql](https://img.shields.io/badge/MySQL-326DE6?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL](https://img.shields.io/badge/-Sql%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=ffffff)
-![PL-SQL](https://img.shields.io/badge/PLSQL-CA2136?style=for-the-badge&logo=oracle&logoColor=white)
+**Observabilidade**
 
-#### Cloud
+<p>
+<img src="./assets/skills/newrelic.svg" alt="New Relic">
+<img src="./assets/skills/opentelemetry.svg" alt="OpenTelemetry">
+<img src="./assets/skills/grafana.svg" alt="Grafana">
+</p>
 
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-C74634?style=for-the-badge&logo=oracle&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+**Desenvolvimento**
 
-#### OS
+<p>
+<img src="./assets/skills/csharp.svg" alt="C#">
+<img src="./assets/skills/python.svg" alt="Python">
+<img src="./assets/skills/javascript.svg" alt="JavaScript">
+<img src="./assets/skills/nodejs.svg" alt="Node.js">
+<img src="./assets/skills/php.svg" alt="PHP">
+</p>
 
-![Windows](http://img.shields.io/badge/-Windows-0078D6?style=flat-square&logo=windows&logoColor=ffffff)
-![Ubuntu/Linux](https://img.shields.io/badge/Ubuntu-E34F26?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-000000?style=for-the-badge&logo=kali-linux&logoColor=white)
-#### Extra
+**Web e protocolos**
 
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
+<p>
+<img src="./assets/skills/react.svg" alt="React">
+<img src="./assets/skills/html5.svg" alt="HTML5">
+<img src="./assets/skills/css.svg" alt="CSS">
+<img src="./assets/skills/http.svg" alt="HTTP">
+<img src="./assets/skills/grpc.svg" alt="gRPC">
+</p>
 
+**Bancos de dados**
 
-<br/>
+<p>
+<img src="./assets/skills/postgresql.svg" alt="PostgreSQL">
+<img src="./assets/skills/mysql.svg" alt="MySQL">
+<img src="./assets/skills/sql-server.svg" alt="SQL Server">
+<img src="./assets/skills/plsql.svg" alt="PL/SQL">
+</p>
+
+**Nuvem e infraestrutura**
+
+<p>
+<img src="./assets/skills/aws.svg" alt="AWS">
+<img src="./assets/skills/oci.svg" alt="Oracle Cloud">
+<img src="./assets/skills/google-cloud.svg" alt="Google Cloud">
+<img src="./assets/skills/docker.svg" alt="Docker">
+</p>
+
+<details>
+<summary>Sistemas operacionais e outras ferramentas</summary>
+
+<p>
+<img src="./assets/skills/amazon-linux.svg" alt="Amazon Linux">
+<img src="./assets/skills/alpine.svg" alt="Alpine Linux">
+<img src="./assets/skills/ubuntu.svg" alt="Ubuntu">
+<img src="./assets/skills/kalilinux.svg" alt="Kali Linux">
+<img src="./assets/skills/windows.svg" alt="Windows">
+<img src="./assets/skills/github.svg" alt="GitHub">
+<img src="./assets/skills/sap.svg" alt="SAP">
+</p>
+
+</details>
 
 ---
 
+<p align="center">
+  <a href="https://github.com/GabrielMaestre?tab=overview">
+    <img src="https://github-stats-extended.vercel.app/api?username=GabrielMaestre&amp;show_icons=true&amp;show=reviews&amp;include_all_commits=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;locale=pt-br&amp;custom_title=Atividade%20no%20GitHub&amp;bg_color=0d1c31&amp;title_color=5aead5&amp;text_color=edf4ff&amp;icon_color=62baff&amp;hide_border=true&amp;border_radius=12&amp;card_width=380" alt="Totais de commits, pull requests, revisões e issues de GabrielMaestre no GitHub">
+  </a>
+</p>
 
-***Github Stats***
-<p><img align="left" src="https://github-readme-stats.vercel.app/api?username=GabrielMaestre&show_icons=true&theme=radical" alt="GabrielMaestre" /></p>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielMaestre&layout=compact&theme=radical" alt="GabrielMaestre" /></p>
+[![Gráfico de contribuições de GabrielMaestre nos últimos 31 dias](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GabrielMaestre&bg_color=0d1c31&color=bed5ed&line=5aead5&point=62baff&area=true&area_color=4391ec&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias&radius=12)](https://github.com/GabrielMaestre?tab=overview)
 
-
-<hr>
-
-[🦜 PaPaGaio](https://cultofthepartyparrot.com)
-
-<div>
-	<img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" width="30" height="30"/>
-</div>
-
------
+<p align="center">
+  <a href="https://cultofthepartyparrot.com">
+    <img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" width="30" height="30" alt="PaPaGaio">
+  </a>
+</p>

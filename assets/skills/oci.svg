@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="40" viewBox="0 0 139 40" role="img" aria-label="Oracle Cloud">
+  <rect x=".5" y="1.5" width="138" height="37" rx="8" fill="#122036" stroke="#31435a"/>
+  <g transform="translate(10 10) scale(0.8333333)" fill="#FF7269"><rect x="1.9" y="5.5" width="20.2" height="13" rx="6.5" fill="none" stroke="#ff736b" stroke-width="3.1"/></g>
+  <text x="38" y="25" font-family="Arial, Liberation Sans, sans-serif" font-size="14" font-weight="bold" fill="#edf4ff">Oracle Cloud</text>
+</svg>
